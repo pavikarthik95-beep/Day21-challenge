@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NewsHub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">📰 NewsHub</div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search news..." />
+      <button onclick="searchNews()">Search</button>
+    </div>
+  </nav>
+
+  <!-- Categories -->
+  <div class="categories">
+    <button onclick="getNews('technology')">Technology</button>
+    <button onclick="getNews('business')">Business</button>
+    <button onclick="getNews('sports')">Sports</button>
+    <button onclick="getNews('health')">Health</button>
+    <button onclick="getNews('entertainment')">Entertainment</button>
+  </div>
+
+  <!-- News Container -->
+  <div class="news-container" id="newsContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
